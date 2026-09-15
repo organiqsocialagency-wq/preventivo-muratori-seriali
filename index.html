@@ -343,10 +343,10 @@ strong{color:var(--txt);font-weight:600}
 /* RICCARDO */
 .who{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:clamp(2rem,5vw,5rem);align-items:center}
 .who > *{min-width:0}
-.who__photo{aspect-ratio:4/5;width:100%;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);position:relative;background:radial-gradient(70% 55% at 50% 38%,rgba(24,231,188,.22),transparent 70%),linear-gradient(180deg,var(--surface-3),var(--surface))}
+.who__photo{aspect-ratio:4/5;width:100%;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line-2);position:relative;background:#fff;box-shadow:0 30px 70px -30px rgba(24,231,188,.35)}
 .who__photo img{width:100%;height:100%;object-fit:cover;object-position:top center;position:relative;z-index:1}
-.who__photo::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(10,10,12,.6),transparent 40%)}
-.who__tag{position:absolute;left:18px;bottom:18px;z-index:2}
+.who__photo::after{display:none}
+.who__tag{position:absolute;left:18px;bottom:18px;z-index:2;background:rgba(10,10,12,.9);border-color:transparent;color:var(--txt);backdrop-filter:blur(6px)}
 .who__role{color:var(--txt-mut);font-size:1rem}
 .who__name{font-family:var(--head);font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:600;letter-spacing:-.02em;margin:.3rem 0 1rem;line-height:1.05}
 .who__bio{font-size:1.05rem;line-height:1.65;max-width:42rem;color:var(--txt-soft)}
